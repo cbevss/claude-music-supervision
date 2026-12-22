@@ -1,0 +1,10 @@
+{
+  "spot_seconds": 30,
+  "message": "One sentence: what the viewer should feel at the end card.",
+  "tempo_bpm": { "target": 100, "tolerance": 6, "allow_half_double": true },
+  "mode": "major",
+  "intro_max_seconds": 3,
+  "energy_arc": [[0.0, 0.35], [0.35, 0.5], [0.7, 0.8], [0.85, 1.0], [1.0, 0.9]],
+  "weights": { "tempo": 0.3, "arc": 0.4, "mode": 0.15, "intro": 0.15 },
+  "require_tags": {}
+}

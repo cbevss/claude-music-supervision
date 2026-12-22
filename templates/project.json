@@ -1,0 +1,21 @@
+{
+  "project": "Example spot",
+  "spot_title": "Example 30",
+  "product": "Example product",
+  "production_company": "Example Films",
+  "ad_id": "",
+  "spot_seconds": 30,
+  "frame_rate": "25",
+  "commercial": true,
+  "paid_advertising": true,
+  "synced_to_picture": true,
+  "edits": true,
+  "share_alike_accepted": false,
+  "media": ["online-organic", "online-paid"],
+  "territories": ["GB"],
+  "flight_start": "2027-02-01",
+  "flight_end": "2027-04-30",
+  "audience": 250000,
+  "attribution_placements": ["video-description", "landing-page"],
+  "cues": [{ "track_id": "lib-001", "in": "00:00:00:00", "out": "00:00:30:00", "usage": "BI" }]
+}

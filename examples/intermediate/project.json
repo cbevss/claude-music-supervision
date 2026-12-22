@@ -1,0 +1,13 @@
+{
+  "project": "Halden morning",
+  "commercial": true,
+  "paid_advertising": true,
+  "synced_to_picture": true,
+  "edits": true,
+  "media": ["online-paid", "broadcast-tv"],
+  "territories": ["GB", "IE"],
+  "flight_start": "2027-02-01",
+  "flight_end": "2027-04-30",
+  "attribution_placements": ["video-description", "landing-page"],
+  "cues": []
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "lib-001",
+      "title": "Example Library Cue",
+      "creator": "Example Composer",
+      "source_url": "https://example.org/library/example-cue",
+      "file": "example_cue.wav",
+      "licence": {
+        "id": "PRODUCTION-LIBRARY",
+        "url": "https://example.org/library/terms",
+        "evidence": [{ "file": "licences/lib-001-certificate.pdf", "retrieved": "2026-01-15" }]
+      },
+      "grant": {
+        "media": ["online-organic", "online-paid"],
+        "territories": ["WW"],
+        "start": "2026-01-15",
+        "end": "perpetual",
+        "commercial_use": true,
+        "paid_advertising": true,
+        "edits_allowed": true,
+        "audience_cap": null,
+        "projects": ["Example spot"]
+      },
+      "writers": [{ "name": "Example Composer", "pro": "PRS", "ipi": "00000000000", "share": 100 }],
+      "publishers": [{ "name": "Example Library Publishing", "pro": "PRS", "share": 100 }],
+      "content_id": "unknown"
+    },
+    {
+      "id": "cc-001",
+      "title": "Example CC Track",
+      "creator": "Example Artist",
+      "source_url": "https://example.org/artist/example-track",
+      "file": "example_cc.wav",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence": [{ "file": "licences/cc-001-page-capture.pdf", "retrieved": "2026-01-15" }]
+      },
+      "writers": [{ "name": "Example Artist", "share": 100 }],
+      "content_id": "unknown"
+    },
+    {
+      "id": "sync-001",
+      "title": "Example Released Song",
+      "creator": "Example Band",
+      "source_url": "https://example.org/label/example-song",
+      "licence": {
+        "id": "SYNC-DIRECT",
+        "evidence": [{ "file": "licences/sync-001-signed-agreements.pdf", "retrieved": "2026-01-15" }]
+      },
+      "rights": {
+        "composition": { "status": "uncleared", "licensor": "Example Publisher" },
+        "recording": { "status": "uncleared", "licensor": "Example Label" }
+      },
+      "writers": [{ "name": "Example Writer", "share": 100 }]
+    }
+  ]
+}

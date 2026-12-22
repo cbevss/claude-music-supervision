@@ -1,0 +1,43 @@
+{
+  "project": "Halden morning",
+  "spot_title": "Morning 30",
+  "product": "Halden kettle (fictional)",
+  "production_company": "Example Films",
+  "ad_id": "",
+  "spot_seconds": 30,
+  "frame_rate": "25",
+  "commercial": true,
+  "paid_advertising": true,
+  "synced_to_picture": true,
+  "edits": true,
+  "media": [
+    "online-paid",
+    "broadcast-tv"
+  ],
+  "territories": [
+    "GB",
+    "IE"
+  ],
+  "flight_start": "2027-02-01",
+  "flight_end": "2027-04-30",
+  "audience": 4000000,
+  "attribution_placements": [
+    "video-description",
+    "landing-page",
+    "end-card"
+  ],
+  "cues": [
+    {
+      "track_id": "trk-lantern",
+      "in": "00:00:00:00",
+      "out": "00:00:27:12",
+      "usage": "BI"
+    },
+    {
+      "track_id": "trk-harbour",
+      "in": "00:00:27:12",
+      "out": "00:00:30:00",
+      "usage": "BI"
+    }
+  ]
+}

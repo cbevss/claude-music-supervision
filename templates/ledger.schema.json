@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Music licence ledger",
+  "type": "object",
+  "required": ["schema_version", "entries"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "entries": { "type": "array", "items": { "$ref": "#/$defs/entry" } }
+  },
+  "$defs": {
+    "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "party": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "pro": { "type": "string" },
+        "ipi": { "type": "string", "pattern": "^\\d+$" },
+        "share": { "type": "number", "minimum": 0, "maximum": 100 }
+      }
+    },
+    "layer": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": { "enum": ["licensed", "owned", "public-domain", "uncleared"] },
+        "licensor": { "type": "string" },
+        "basis": { "type": "string" }
+      }
+    },
+    "entry": {
+      "type": "object",
+      "required": ["id", "title", "creator", "source_url", "licence"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "title": { "type": "string", "minLength": 1 },
+        "creator": { "type": "string", "minLength": 1 },
+        "source_url": { "type": "string", "pattern": "^https://" },
+        "file": { "type": "string" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "licence": {
+          "type": "object",
+          "required": ["id"],
+          "properties": {
+            "id": { "pattern": "^(CC0-1\\.0|PUBLIC-DOMAIN|CC-BY(-NC)?(-SA|-ND)?-(1\\.0|2\\.0|2\\.5|3\\.0|4\\.0)|ROYALTY-FREE|PRODUCTION-LIBRARY|SYNC-DIRECT|COMMISSION|AI-GENERATED)$" },
+            "url": { "type": "string", "pattern": "^https://" },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["file", "retrieved"],
+                "properties": {
+                  "file": { "type": "string" },
+                  "retrieved": { "$ref": "#/$defs/date" },
+                  "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+                }
+              }
+            }
+          }
+        },
+        "grant": {
+          "type": "object",
+          "properties": {
+            "media": { "type": "array", "items": { "enum": ["online-organic", "online-paid", "broadcast-tv", "broadcast-radio", "cinema", "in-store", "events", "apps-games", "internal"] } },
+            "territories": { "type": "array", "items": { "type": "string", "pattern": "^[A-Z]{2}$" } },
+            "start": { "$ref": "#/$defs/date" },
+            "end": { "type": "string", "pattern": "^(perpetual|\\d{4}-\\d{2}-\\d{2})$" },
+            "commercial_use": { "type": "boolean" },
+            "paid_advertising": { "type": "boolean" },
+            "edits_allowed": { "type": "boolean" },
+            "audience_cap": { "type": ["integer", "null"], "minimum": 0 },
+            "projects": { "oneOf": [ { "const": "any" }, { "type": "array", "items": { "type": "string" } } ] }
+          }
+        },
+        "rights": {
+          "type": "object",
+          "properties": {
+            "composition": { "$ref": "#/$defs/layer" },
+            "recording": { "$ref": "#/$defs/layer" }
+          }
+        },
+        "writers": { "type": "array", "items": { "$ref": "#/$defs/party" } },
+        "publishers": { "type": "array", "items": { "$ref": "#/$defs/party" } },
+        "isrc": { "type": "string" },
+        "iswc": { "type": "string" },
+        "content_id": { "enum": ["yes", "no", "unknown"] },
+        "attribution_required": { "type": "boolean" },
+        "attribution_text": { "type": "string" },
+        "copyright_notice": { "type": "string" },
+        "disclaimer_notice": { "type": "string" },
+        "modifications": { "type": "string" },
+        "tags": { "type": "object" }
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "trk-lantern",
+      "title": "Lantern Drive",
+      "creator": "Mira Toft",
+      "source_url": "https://example.org/library/lantern-drive",
+      "file": "lantern_drive.wav",
+      "licence": {
+        "id": "PRODUCTION-LIBRARY",
+        "evidence": [
+          {
+            "file": "licences/lantern.txt",
+            "retrieved": "2026-12-01",
+            "sha256": "f46532b1ab23dedefb91e2c3d203595a8b8e14e71654d6e304560703bbb326e2"
+          }
+        ]
+      },
+      "grant": {
+        "media": [
+          "online-organic",
+          "online-paid",
+          "broadcast-tv"
+        ],
+        "territories": [
+          "GB",
+          "IE"
+        ],
+        "start": "2026-12-01",
+        "end": "perpetual",
+        "commercial_use": true,
+        "paid_advertising": true,
+        "edits_allowed": true,
+        "audience_cap": null,
+        "projects": [
+          "Halden morning"
+        ]
+      },
+      "writers": [
+        {
+          "name": "Mira Toft",
+          "pro": "PRS",
+          "ipi": "00000000001",
+          "share": 100
+        }
+      ],
+      "publishers": [
+        {
+          "name": "Fictional Lantern Library",
+          "pro": "PRS",
+          "share": 100
+        }
+      ],
+      "isrc": "XX-000-26-00001",
+      "iswc": "T-000.000.001-0",
+      "content_id": "no"
+    },
+    {
+      "id": "trk-harbour",
+      "title": "Paper Harbour",
+      "creator": "Jon Ekeland",
+      "source_url": "https://example.org/artists/paper-harbour",
+      "file": "paper_harbour.wav",
+      "licence": {
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "evidence": [
+          {
+            "file": "licences/harbour.txt",
+            "retrieved": "2026-12-01",
+            "sha256": "182e35a81af83f7b14fe7bf9c251eaba25da17add983ab3399085f5b8eedf290"
+          }
+        ]
+      },
+      "writers": [
+        {
+          "name": "Jon Ekeland",
+          "share": 100
+        }
+      ],
+      "content_id": "unknown"
+    }
+  ]
+}

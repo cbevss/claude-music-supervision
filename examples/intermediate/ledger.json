@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "trk-lantern", "title": "Lantern Drive", "creator": "Mira Toft",
+      "source_url": "https://example.org/library/lantern-drive", "file": "lantern_drive.wav",
+      "licence": { "id": "PRODUCTION-LIBRARY", "evidence": [{ "file": "licences/lantern.txt", "retrieved": "2026-12-01" }] },
+      "grant": { "media": ["online-organic", "online-paid", "broadcast-tv"], "territories": ["GB", "IE"], "end": "perpetual", "commercial_use": true, "paid_advertising": true, "edits_allowed": true, "projects": ["Halden morning"] },
+      "content_id": "no"
+    },
+    {
+      "id": "trk-harbour", "title": "Paper Harbour", "creator": "Jon Ekeland",
+      "source_url": "https://example.org/artists/paper-harbour", "file": "paper_harbour.wav",
+      "licence": { "id": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0/", "evidence": [{ "file": "licences/harbour.txt", "retrieved": "2026-12-01" }] },
+      "content_id": "unknown"
+    },
+    {
+      "id": "trk-copper", "title": "Copper Sprint", "creator": "The Low Meridians",
+      "source_url": "https://example.org/artists/copper-sprint", "file": "copper_sprint.wav",
+      "licence": { "id": "CC-BY-NC-4.0", "url": "https://creativecommons.org/licenses/by-nc/4.0/", "evidence": [{ "file": "licences/copper.txt", "retrieved": "2026-12-01" }] }
+    },
+    {
+      "id": "trk-orchard", "title": "Glass Orchard", "creator": "Sana Reyl",
+      "source_url": "https://example.org/stock/glass-orchard", "file": "glass_orchard.wav",
+      "licence": { "id": "ROYALTY-FREE", "evidence": [{ "file": "licences/orchard.txt", "retrieved": "2026-12-01" }] },
+      "grant": { "media": ["online-organic", "online-paid"], "territories": ["WW"], "end": "perpetual", "commercial_use": true, "paid_advertising": true, "edits_allowed": true, "projects": "any" },
+      "content_id": "yes"
+    }
+  ]
+}
